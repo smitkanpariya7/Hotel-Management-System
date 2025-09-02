@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "169011242394",
+    "project_id": "hmsp-21e0a",
+    "storage_bucket": "hmsp-21e0a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:169011242394:android:39349a472ae52515590623",
+        "android_client_info": {
+          "package_name": "com.project.hotelmanagement"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAotq9aDhiCx6WTq5t5oUGtVD5Ne68c5go"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:169011242394:android:04f47b1dbde407ec590623",
+        "android_client_info": {
+          "package_name": "com.project.hotelmanagementadmin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAotq9aDhiCx6WTq5t5oUGtVD5Ne68c5go"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

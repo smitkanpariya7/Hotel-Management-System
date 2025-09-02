@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">HotelManagementAdmin</string>
+    <string-array name="room_availability_options">
+        <item>Available</item>
+        <item>Booked</item>
+        <item>Under Maintenance</item>
+    </string-array>
+</resources>

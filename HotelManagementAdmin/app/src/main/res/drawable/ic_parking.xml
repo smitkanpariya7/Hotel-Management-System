@@ -1,0 +1,12 @@
+<!-- Car Icon -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#000000"
+        android:strokeWidth="1"
+        android:pathData="M5,11L6.5,6H17.5L19,11M5,11C3.9,11 3,11.9 3,13V17C3,17.6 3.4,18 4,18H5C5.6,18 6,17.6 6,17V16H18V17C18,17.6 18.4,18 19,18H20C20.6,18 21,17.6 21,17V13C21,11.9 20.1,11 19,11M6.5,16C5.7,16 5,15.3 5,14.5C5,13.7 5.7,13 6.5,13C7.3,13 8,13.7 8,14.5C8,15.3 7.3,16 6.5,16M17.5,16C16.7,16 16,15.3 16,14.5C16,13.7 16.7,13 17.5,13C18.3,13 19,13.7 19,14.5C19,15.3 18.3,16 17.5,16Z"/>
+</vector>

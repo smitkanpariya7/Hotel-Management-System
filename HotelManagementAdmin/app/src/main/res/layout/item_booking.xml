@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <TextView android:id="@+id/tvGuestName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Customer Name: "
+        android:textColor="@color/nav_text_color"
+        />
+
+    <TextView android:id="@+id/tvCheckInDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Check-in: "
+        android:textColor="@color/nav_text_color"/>
+
+    <TextView android:id="@+id/tvCheckOutDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Check-out: "
+        android:textColor="@color/nav_text_color"/>
+
+    <TextView android:id="@+id/tvGuests"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Guests: "
+        android:textColor="@color/nav_text_color"/>
+
+    <TextView android:id="@+id/tvRoomType"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Room: "
+        android:textColor="@color/nav_text_color"/>
+</LinearLayout>

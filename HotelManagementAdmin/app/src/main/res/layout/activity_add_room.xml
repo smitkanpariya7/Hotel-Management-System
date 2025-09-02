@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- ScrollView for all content except the Bottom Navigation -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/bottom_navigation"
+        tools:ignore="NotSibling">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@android:color/white">
+
+            <!-- Basic Room Information -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Basic Room Information"
+                android:textSize="18sp"
+                android:textColor="#333333"
+                android:textStyle="bold"
+                android:layout_marginBottom="10dp"/>
+
+            <EditText
+                android:id="@+id/room_number"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Room Number"
+                android:inputType="number"
+                android:background="@drawable/rounded_edittext"
+                android:padding="12dp"
+                android:layout_marginBottom="12dp"/>
+
+            <EditText
+                android:id="@+id/room_price"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Room Price"
+                android:inputType="numberDecimal"
+                android:background="@drawable/rounded_edittext"
+                android:padding="12dp"
+                android:layout_marginBottom="12dp"/>
+
+            <EditText
+                android:id="@+id/room_type"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Room Type (e.g., Deluxe, Suite)"
+                android:background="@drawable/rounded_edittext"
+                android:padding="12dp"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- Replace the EditText for Availability with a Spinner -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Availability"
+                android:textSize="16sp"
+                android:textColor="#333333"
+                android:textStyle="bold"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="8dp"/>
+
+            <Spinner
+                android:id="@+id/roomAvailability"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/rounded_edittext"
+                android:padding="12dp"
+                android:layout_marginBottom="12dp"/>
+
+
+            <!-- Room Amenities -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Room Amenities"
+                android:textSize="16sp"
+                android:textColor="#333333"
+                android:textStyle="bold"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="8dp"/>
+
+            <CheckBox
+                android:id="@+id/amenity_wifi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Free WiFi"
+                android:textSize="14sp"
+                android:layout_marginBottom="8dp"/>
+
+            <CheckBox
+                android:id="@+id/amenity_air_conditioning"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Air Conditioning"
+                android:textSize="14sp"
+                android:layout_marginBottom="8dp"/>
+
+            <CheckBox
+                android:id="@+id/amenity_laundry"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Laundry Service"
+                android:textSize="14sp"
+                android:layout_marginBottom="8dp"/>
+
+            <CheckBox
+                android:id="@+id/amenity_tv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="TV in Room"
+                android:textSize="14sp"
+                android:layout_marginBottom="8dp"/>
+
+            <CheckBox
+                android:id="@+id/amenity_free_breakfast"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Free Breakfast"
+                android:textSize="14sp"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- Room Description -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Room Description"
+                android:textSize="16sp"
+                android:textColor="#333333"
+                android:textStyle="bold"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="8dp"/>
+
+            <EditText
+                android:id="@+id/room_description"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Room Description"
+                android:inputType="textMultiLine"
+                android:background="@drawable/rounded_edittext"
+                android:padding="12dp"
+                android:layout_marginBottom="12dp"
+                android:lines="4"
+                android:maxLines="6"/>
+
+            <!-- Upload Room Images -->
+<!--            <TextView-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="Upload Room Images"-->
+<!--                android:textSize="16sp"-->
+<!--                android:textColor="#333333"-->
+<!--                android:textStyle="bold"-->
+<!--                android:layout_marginTop="20dp"-->
+<!--                android:layout_marginBottom="8dp"/>-->
+
+            <!-- ImageView to display selected room image -->
+<!--            <ImageView-->
+<!--                android:id="@+id/room_image"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="200dp"-->
+<!--                android:layout_marginBottom="12dp"-->
+<!--                android:src="@android:drawable/ic_menu_gallery"-->
+<!--                android:contentDescription="Room Image"-->
+<!--                android:scaleType="centerCrop"/>-->
+
+            <!-- Button to open the image picker -->
+<!--            <Button-->
+<!--                android:id="@+id/upload_images_btn"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="Upload Image"-->
+<!--                android:backgroundTint="@color/blue"-->
+<!--                android:textColor="@android:color/white"-->
+<!--                android:padding="12dp"-->
+<!--                android:layout_marginBottom="12dp"/>-->
+
+            <!-- Save Room Button -->
+            <Button
+                android:id="@+id/save_room_btn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Save Room"
+                android:backgroundTint="@color/blue"
+                android:textColor="@android:color/white"
+                android:padding="14dp"
+                android:textSize="16sp"
+                android:layout_marginTop="20dp"/>
+
+            <!-- Progress Bar -->
+            <ProgressBar
+                android:id="@+id/progress_bar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:visibility="gone"
+                style="?android:attr/progressBarStyleLarge"
+                android:layout_gravity="center"/>
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>

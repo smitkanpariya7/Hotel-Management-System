@@ -1,0 +1,12 @@
+<!-- Updated Swimming Pool Icon -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#000000"
+        android:strokeWidth="1"
+        android:pathData="M2,20H22V22H2M2,17H22V19H2M2,14H22V16H2M5,12C5,9.2 7.2,7 10,7C12.8,7 15,9.2 15,12V14H17V12C17,8.1 13.9,5 10,5C6.1,5 3,8.1 3,12V14H5V12M19,14C19,13.4 19.4,13 20,13C20.6,13 21,13.4 21,14V18C21,18.6 20.6,19 20,19C19.4,19 19,18.6 19,18V14M10,14C9.4,14 9,14.4 9,15V18C9,18.6 9.4,19 10,19C10.6,19 11,18.6 11,18V15C11,14.4 10.6,14 10,14Z"/>
+</vector>
